@@ -1,0 +1,14 @@
+quantity,value
+configurations,900.0
+no_monitoring_optimal,235.0
+share_fat_ge_p1_all,1.0
+interior,626.0
+share_fat_gt_p1,1.0
+share_fat_gt_const,0.8706070287539937
+share_fat_lt_const,0.12619808306709265
+saving_pct_p10,13.102835955384869
+saving_pct_p50,38.09015364481298
+saving_pct_p90,69.5522887924277
+regret_pct_p10,0.6213350522090932
+regret_pct_p50,7.062320119511445
+regret_pct_p90,20.35918903668842
